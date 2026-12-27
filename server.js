@@ -7,7 +7,7 @@ const fs = require('fs');
 const path = require('path');
 
 const PORT = Number(process.env.PORT) || 8080;
-const BACKEND = new URL(process.env.BACKEND_URL || 'https://brandbackend-deploy-production-9526.up.railway.app');
+const BACKEND = new URL(process.env.BACKEND_URL || 'https://brandbackend-deploy-production.up.railway.app');
 const ROOT = path.resolve(__dirname, 'dist/modernize');
 const INDEX = path.join(ROOT, 'index.html');
 
